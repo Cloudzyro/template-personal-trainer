@@ -17,11 +17,11 @@ Checked and clean: no uppercase tracked labels, no pill badges, no gradients, gl
 
 ## Direction
 
-- Product: the site of a one-person strength coach, so people can see programs and prices and apply for coaching
+- Product: the site of a one-person strength coach, so people can see programmes and prices and apply for coaching
 - Character: direct, methodical, encouraging
 - World: a training log on a clipboard, chalk, a loaded barbell, a weight room under plain light
 - Moments: the training log card in the hero with a week of lifts, and the before and after figures in the results
-- Signature: set and rep notation in mono ("4 x 6 @ RPE 7"), used for lifts, programs and approach details only
+- Signature: set and rep notation in mono ("4 x 6 @ RPE 7"), used for lifts, programmes and approach details only
 
 ## What changed
 
@@ -29,7 +29,11 @@ Checked and clean: no uppercase tracked labels, no pill badges, no gradients, gl
 - Copy: package buttons say "Apply" with a full accessible label; "rota" became "schedule"; no arrow notation
 - Type: optional hints sit inline with their label
 - Details: results tables use fixed columns so before and after figures align across stories
-- Visuals and motion: unchanged; one press scale on buttons, color changes on hover
+- Visuals and motion: unchanged; one press scale on buttons, colour changes on hover
 
 screenshot-2: Programs page, one-to-one packages and prices
 screenshot-3: Results page with sample client stories
+
+## UK edition (17 December 2026)
+
+Rewritten for a British coach: Nia Beresford Coaching, Walthamstow, east London. UK English (programme, travelled), pounds, kilograms, a UK mobile number, CIMSPA and British Weightlifting qualifications, UK times (6.30am). Routes such as /programs are unchanged.

@@ -3,12 +3,12 @@ import Base from "../layouts/Base.astro";
 import { site, programs, programNotes } from "../data/site";
 ---
 
-<Base title="Programs and prices" description="One-to-one sessions, small group training and online coaching with Imani Brooks, with prices and what each includes.">
+<Base title="Programmes and prices" description="One-to-one sessions, small group training and online coaching with Nia Beresford, with prices and what each includes.">
   <header class="page-head">
     <div class="wrap">
-      <h1>Programs and prices</h1>
+      <h1>Programmes and prices</h1>
       <p class="lede">Three ways to train together. Every option starts with an assessment and a plan written for you.</p>
-      <nav class="jump" aria-label="Program types">
+      <nav class="jump" aria-label="Programme types">
         {programs.map((p) => <a href={`#${p.id}`}>{p.title}</a>)}
       </nav>
     </div>
